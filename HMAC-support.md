@@ -20,3 +20,5 @@ const msgBytes = Uint8Array.from(msg, c => c.charCodeAt(0))
 window.btoa(String.fromCharCode(...new Uint8Array(signature)))
 
 ```
+
+completed in [#25 Support HMAC signatures](https://github.com/ridomin/iothub-webclient/issues/25)
