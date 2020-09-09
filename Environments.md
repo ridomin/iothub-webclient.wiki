@@ -1,3 +1,3 @@
--master branch deployed to https://mqtt.rido.dev
--dev branch deployed to https://mqtt-next.rido.dev
--PRS deployed to https://gentle-flower-02b104e1e-{#PR}.azurestaticapps.net
+- master branch deployed to https://mqtt.rido.dev
+- dev branch deployed to https://mqtt-next.rido.dev
+- PRS deployed to https://gentle-flower-02b104e1e-{#PR}.azurestaticapps.net
