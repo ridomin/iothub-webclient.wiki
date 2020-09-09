@@ -11,3 +11,12 @@ const cryptoKey = await window.crypto.subtle.importKey(
 window.crypto.subtle.sign('HMAC', cryptoKey, msgBytes)
 
 ```
+
+To follow the authetication guidelines the messages must be encoded to/from base 64 and serialized using in byte arrays
+
+```js
+const keyBytes = Uint8Array.from(window.atob(key), c => c.charCodeAt(0))
+const msgBytes = Uint8Array.from(msg, c => c.charCodeAt(0))
+window.btoa(String.fromCharCode(...new Uint8Array(signature)))
+
+```
